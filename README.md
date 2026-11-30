@@ -1,4 +1,4 @@
-@"
+
 # DCIT407-Group22-ImageSteganography
 
 ## Project Overview
@@ -13,6 +13,14 @@ Image steganography project for **DCIT 407** implementing a core embedding and e
 
 ## Installation
 1. Clone the repository:
-   ````bash
-   git clone [https://github.com/DCIT-407-IMAGE-PROCESSING/DCIT407-Group22-ImageSteganography.git](https://github.com/DCIT-407-IMAGE-PROCESSING/DCIT407-Group22-ImageSteganography.git)
+   `````bash
+   git clone https://github.com/DCIT-407-IMAGE-PROCESSING/DCIT407-Group22-ImageSteganography.git
    cd DCIT407-Group22-ImageSteganography
+
+## Dataset & Sample Images
+- **Source Dataset:** *Small image dataset for unsupervised clustering* (`heavensky/image-dataset-for-unsupervised-clustering` on Kaggle)
+- **License:** CC0: Public Domain
+- **Curation & Privacy:** Filtered locally to 40 non-person cover images (animals, food, and scenes; human and portrait photos excluded). The full working set is kept outside Git to keep the repository lightweight, while three lossless PNG cover samples are stored in `data/samples/` for smoke testing and live demos:
+- `data/samples/cat.png`
+- `data/samples/cave.png`
+- `data/samples/sushi.png`
